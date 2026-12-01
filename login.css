@@ -1,0 +1,264 @@
+/* Styles used by login.html. Shared layout rules are included here. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  line-height: 1.6;
+  background-color: #f2f5f9;
+}
+
+h1, h2, h3 {
+  color: #0b2545;
+  line-height: 1.2;
+}
+
+ul, ol {
+  margin-left: 25px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+header {
+  background-color: #0b2545;
+  padding: 15px 5%;
+  /* flex puts the logo and menu side by side */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  /* sticky keeps the header at the top while scrolling */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #ffc300;
+}
+
+nav a {
+  color: #cfd8e6;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #ffc300;
+}
+
+nav a.active {
+  color: #ffc300;
+  border-bottom: 3px solid #ffc300;
+}
+
+@keyframes pulse {
+  from {
+    box-shadow: 0 0 0 0 rgba(215, 38, 61, 0.7);
+  }
+  to {
+    box-shadow: 0 0 0 40px rgba(215, 38, 61, 0);
+  }
+}
+
+.stripe {
+  height: 14px;
+  background-image: url(images/stripe.svg);
+}
+
+.page-title {
+  background-color: #0b2545;
+  /* make the picture cover the whole title area */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px 5%;
+}
+
+.page-title h1 {
+  color: white;
+  font-size: 42px;
+}
+
+.page-title p {
+  color: #cfd8e6;
+  margin-top: 8px;
+}
+
+.page-login .page-title {
+  background-image: url(images/banner-login.svg);
+}
+
+nav a.login-link {
+  background-color: #ffc300;
+  color: #0b2545;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 5px;
+}
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 5% 10px;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.notice {
+  background-color: #fff6d6;
+  border-left: 6px solid #ffc300;
+  padding: 15px 20px;
+  margin-top: 25px;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th {
+  background-color: #0b2545;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #dddddd;
+}
+
+details {
+  background-color: white;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: #0b2545;
+}
+
+details p {
+  margin-top: 10px;
+}
+
+.form-box {
+  max-width: 480px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  border-top: 6px solid #d7263d;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.form-box label {
+  display: block;
+  margin: 16px 0 6px;
+  font-weight: bold;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"],
+.form-box select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #cfd8e6;
+  border-radius: 5px;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+  border-color: #0b2545;
+  outline: none;
+}
+
+.form-box .remember {
+  margin-top: 16px;
+}
+
+.form-box .inline-label {
+  display: inline;
+  font-weight: normal;
+}
+
+.form-box button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  background-color: #d7263d;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background-color: #0b2545;
+}
+
+.forgot {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.forgot a {
+  color: #d7263d;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #0b2545;
+  color: #cfd8e6;
+  text-align: center;
+  padding: 30px 5%;
+  margin-top: 60px;
+}
+
+footer strong {
+  color: #ffc300;
+}
+
+@media (max-width: 600px) {
+nav a {
+    margin: 0 12px 0 0;
+  }
+}
+
+@media print {
+header,
+  footer {
+    display: none;
+  }
+}
