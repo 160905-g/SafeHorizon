@@ -1,23 +1,17 @@
-/* SafeHorizon - styles for index.html (only this page uses this file) */
-
-/* reset and basic page style */
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: Roboto, sans-serif;
   color: #222222;
   line-height: 1.6;
   background-color: #eef3f8;
-  /* a soft picture that stays still while you scroll */
   background-image: url(../images/site-bg.svg);
   background-size: cover;
   background-position: center;
@@ -37,8 +31,6 @@ li {
   margin: 8px 0;
 }
 
-/* header and menu */
-
 header {
   background-color: #0b2545;
   padding: 15px 5%;
@@ -46,7 +38,6 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  /* stays at the top while you scroll */
   position: sticky;
   top: 0;
   z-index: 10;
@@ -74,13 +65,11 @@ nav a:hover {
   color: #ffc300;
 }
 
-/* the page we are on */
 nav a.active {
   color: #ffc300;
   border-bottom: 3px solid #ffc300;
 }
 
-/* yellow login button in the menu */
 nav a.login-link {
   background-color: #ffc300;
   color: #0b2545;
@@ -88,10 +77,6 @@ nav a.login-link {
   padding: 6px 14px;
   border-radius: 5px;
 }
-
-/* welcome section */
-
-/* sunrise picture behind the welcome text, with a dark layer on top so the words are easy to read */
 .hero {
   background: linear-gradient(rgba(7, 24, 47, 0.45), rgba(7, 24, 47, 0.45)), url(../images/hero-home.svg) center / cover no-repeat;
   color: white;
@@ -125,7 +110,6 @@ nav a.login-link {
   text-decoration: none;
 }
 
-/* the red 112 circle */
 .sos {
   width: 220px;
   height: 220px;
@@ -153,8 +137,6 @@ nav a.login-link {
   }
 }
 
-/* home page extras */
-
 .stages-band {
   background: linear-gradient(rgba(11, 37, 69, 0.75), rgba(11, 37, 69, 0.75)), url(../images/stages-bg.svg) center / cover;
   margin-top: 50px;
@@ -180,15 +162,11 @@ nav a.login-link {
   margin-bottom: 10px;
 }
 
-/* warning stripe */
-
-/* yellow and blue warning tape under the top section */
 .stripe {
   height: 14px;
   background-image: url(../images/stripe.svg);
 }
 
-/* sections */
 
 section {
   max-width: 1000px;
@@ -201,20 +179,13 @@ section h2 {
   margin-bottom: 25px;
 }
 
-/* boxes in a row */
 
-/* boxes sit side by side and drop to the next line when there is no room */
 .grid {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
 
-/* cards with a picture */
-
-/* cards with a picture behind the text.
-   The picture is its own layer (::before), so we can blur it
-   without blurring the words. */
 .photo-card {
   position: relative;
   flex: 1 1 220px;
@@ -232,7 +203,6 @@ section h2 {
   transition: transform 0.25s;
 }
 
-/* the blurred picture (each card gets its own picture further down) */
 .photo-card::before {
   content: "";
   position: absolute;
@@ -246,7 +216,6 @@ section h2 {
   transition: filter 0.4s, transform 0.4s;
 }
 
-/* a soft dark layer so the white text is easy to read */
 .photo-card::after {
   content: "";
   position: absolute;
@@ -274,7 +243,6 @@ a.photo-card:hover::before {
   transform: scale(1.08);
 }
 
-/* a picture for each card */
 
 .pc-tile-alerts::before {
   background-image: url(../images/tile-alerts.svg);
@@ -316,7 +284,6 @@ a.photo-card:hover::before {
   background-image: url(../images/tile-myths.svg);
 }
 
-/* columns */
 
 .columns {
   display: flex;
@@ -339,9 +306,6 @@ a.photo-card:hover::before {
   border-left: 8px solid #d7263d;
 }
 
-/* footer */
-
-/* the city picture sits at the bottom of the footer */
 footer {
   background: #0b2545 url(../images/city.svg) center bottom / cover no-repeat;
   color: #cfd8e6;
@@ -354,7 +318,6 @@ footer strong {
   color: #ffc300;
 }
 
-/* small screens */
 
 @media (max-width: 600px) {
   .hero {
@@ -370,7 +333,6 @@ footer strong {
   }
 }
 
-/* printing */
 
 @media print {
   header,
