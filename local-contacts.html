@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafeHorizon - Local Help</title>
+  <link rel="stylesheet" href="css/local-contacts.css">
+</head>
+
+<body class="page-local">
+
+  <header>
+    <a class="logo" href="index.html">Safe<span>Horizon</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="disasters.html">Disasters</a>
+      <a href="first-aid.html">First Aid</a>
+      <a href="emergency-kit.html">Kit</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="myths-facts.html">Myths</a>
+      <a href="kids-corner.html">Kids</a>
+      <a href="contacts.html">Contacts</a>
+      <a class="active" href="local-contacts.html">Local Help</a>
+      <a href="faq.html">FAQ</a>
+      <a class="login-link" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>Local Help</h1>
+    <p>Choose your location to see the emergency numbers for it.</p>
+  </div>
+  <div class="stripe"></div>
+
+  <section>
+    <h2>Choose your location</h2>
+
+    <!-- Each button links to a box with the same id (#andhra, #telangana ...) -->
+    <div class="chips">
+      <a class="chip" href="#andhra">Andhra Pradesh</a>
+      <a class="chip" href="#telangana">Telangana</a>
+      <a class="chip" href="#tamilnadu">Tamil Nadu</a>
+      <a class="chip" href="#kerala">Kerala</a>
+      <a class="chip" href="#maharashtra">Maharashtra</a>
+    </div>
+
+    <p class="hint">Click a button above. The numbers for that state will appear below.</p>
+
+    <!-- Box for Andhra Pradesh. It stays hidden until its button is clicked -->
+    <div class="state-box" id="andhra">
+      <h3>Andhra Pradesh</h3>
+      <table>
+        <tr>
+          <th>Number</th>
+          <th>Service</th>
+        </tr>
+        <tr>
+          <td class="number">1070</td>
+          <td>State disaster helpline (APSDMA)</td>
+        </tr>
+        <tr>
+          <td class="number">1800 425 0101</td>
+          <td>APSDMA toll-free helpline</td>
+        </tr>
+        <tr>
+          <td class="number">112</td>
+          <td>All emergencies</td>
+        </tr>
+        <tr>
+          <td class="number">100</td>
+          <td>Police</td>
+        </tr>
+        <tr>
+          <td class="number">108</td>
+          <td>Emergency medical help</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Box for Telangana. It stays hidden until its button is clicked -->
+    <div class="state-box" id="telangana">
+      <h3>Telangana</h3>
+      <table>
+        <tr>
+          <th>Number</th>
+          <th>Service</th>
+        </tr>
+        <tr>
+          <td class="number">112</td>
+          <td>All emergencies</td>
+        </tr>
+        <tr>
+          <td class="number">100</td>
+          <td>Police</td>
+        </tr>
+        <tr>
+          <td class="number">108</td>
+          <td>Emergency medical help</td>
+        </tr>
+      </table>
+      <div class="notice">Only national numbers are listed here. Check the Telangana State Disaster Management website for state and district helplines.</div>
+    </div>
+
+    <!-- Box for Tamil Nadu. It stays hidden until its button is clicked -->
+    <div class="state-box" id="tamilnadu">
+      <h3>Tamil Nadu</h3>
+      <table>
+        <tr>
+          <th>Number</th>
+          <th>Service</th>
+        </tr>
+        <tr>
+          <td class="number">1070</td>
+          <td>State control room</td>
+        </tr>
+        <tr>
+          <td class="number">1077</td>
+          <td>District (Collectorate) control room</td>
+        </tr>
+        <tr>
+          <td class="number">112</td>
+          <td>All emergencies</td>
+        </tr>
+        <tr>
+          <td class="number">100</td>
+          <td>Police</td>
+        </tr>
+        <tr>
+          <td class="number">108</td>
+          <td>Emergency medical help</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Box for Kerala. It stays hidden until its button is clicked -->
+    <div class="state-box" id="kerala">
+      <h3>Kerala</h3>
+      <table>
+        <tr>
+          <th>Number</th>
+          <th>Service</th>
+        </tr>
+        <tr>
+          <td class="number">1070</td>
+          <td>State disaster management helpline</td>
+        </tr>
+        <tr>
+          <td class="number">112</td>
+          <td>All emergencies</td>
+        </tr>
+        <tr>
+          <td class="number">100</td>
+          <td>Police</td>
+        </tr>
+        <tr>
+          <td class="number">108</td>
+          <td>Emergency medical help</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Box for Maharashtra. It stays hidden until its button is clicked -->
+    <div class="state-box" id="maharashtra">
+      <h3>Maharashtra</h3>
+      <table>
+        <tr>
+          <th>Number</th>
+          <th>Service</th>
+        </tr>
+        <tr>
+          <td class="number">1070</td>
+          <td>State disaster control room</td>
+        </tr>
+        <tr>
+          <td class="number">112</td>
+          <td>All emergencies</td>
+        </tr>
+        <tr>
+          <td class="number">100</td>
+          <td>Police</td>
+        </tr>
+        <tr>
+          <td class="number">108</td>
+          <td>Emergency medical help</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="notice">
+      Numbers can change. Always confirm on your state disaster management authority's website. Dial 112 if you are not sure.
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 <strong>SafeHorizon</strong> · A student project about staying safe in emergencies.</p>
+    <p>In an emergency? Call <strong>112</strong> straight away.</p>
+  </footer>
+
+</body>
+
+</html>
