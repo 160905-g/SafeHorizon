@@ -1,6 +1,3 @@
-/* SafeHorizon - styles for alerts.html (only this page uses this file) */
-
-/* reset and basic page style */
 
 * {
   margin: 0;
@@ -17,8 +14,7 @@ body {
   color: #222222;
   line-height: 1.6;
   background-color: #eef3f8;
-  /* a soft picture that stays still while you scroll */
-  background-image: url(../images/site-bg.svg);
+  background-image: url("site-bg.svg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -37,7 +33,6 @@ li {
   margin: 8px 0;
 }
 
-/* header and menu */
 
 header {
   background-color: #0b2545;
@@ -46,7 +41,6 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  /* stays at the top while you scroll */
   position: sticky;
   top: 0;
   z-index: 10;
@@ -73,14 +67,11 @@ nav a {
 nav a:hover {
   color: #ffc300;
 }
-
-/* the page we are on */
 nav a.active {
   color: #ffc300;
   border-bottom: 3px solid #ffc300;
 }
 
-/* yellow login button in the menu */
 nav a.login-link {
   background-color: #ffc300;
   color: #0b2545;
@@ -89,15 +80,10 @@ nav a.login-link {
   border-radius: 5px;
 }
 
-/* warning stripe */
-
-/* yellow and blue warning tape under the top section */
 .stripe {
   height: 14px;
-  background-image: url(../images/stripe.svg);
+  background-image: url("stripe.svg");
 }
-
-/* page title */
 
 .page-title {
   background-color: #0b2545;
@@ -120,9 +106,6 @@ nav a.login-link {
 .page-alerts .page-title {
   background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-alerts.svg);
 }
-
-/* sections */
-
 section {
   max-width: 1000px;
   margin: 0 auto;
@@ -134,16 +117,11 @@ section h2 {
   margin-bottom: 25px;
 }
 
-/* boxes in a row */
-
-/* boxes sit side by side and drop to the next line when there is no room */
 .grid {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
-
-/* notice box */
 
 .notice {
   background-color: #fff6d6;
@@ -152,9 +130,6 @@ section h2 {
   margin-top: 25px;
   border-radius: 5px;
 }
-
-/* checklist */
-
 .check-item {
   background-color: white;
   padding: 14px;
@@ -167,14 +142,11 @@ section h2 {
   height: 20px;
   margin-right: 10px;
 }
-
-/* ticked items get crossed out */
 .check-item input:checked + label {
   text-decoration: line-through;
   color: gray;
 }
 
-/* location buttons */
 
 .chips {
   display: flex;
@@ -201,7 +173,6 @@ section h2 {
   margin-bottom: 15px;
 }
 
-/* hidden until its button is clicked: the box id matches the address in the browser (:target) */
 .state-box {
   display: none;
   margin-top: 15px;
@@ -215,8 +186,6 @@ section h2 {
 .state-box h3 {
   margin-bottom: 10px;
 }
-
-/* alerts and news */
 
 .alert {
   padding: 18px 22px;
@@ -278,16 +247,12 @@ section h2 {
   padding-bottom: 16px;
 }
 
-/* short line under the heading */
 
 .intro {
   color: #444444;
   font-size: 17px;
   margin-bottom: 15px;
 }
-
-/* banner near the bottom with a picture behind the text */
-
 .tip-band {
   width: 90%;
   max-width: 1000px;
@@ -321,11 +286,8 @@ section h2 {
   background: linear-gradient(rgba(11, 37, 69, 0.6), rgba(11, 37, 69, 0.6)), url(../images/banner-disasters.svg) center / cover;
 }
 
-/* footer */
-
-/* the city picture sits at the bottom of the footer */
 footer {
-  background: #0b2545 url(../images/city.svg) center bottom / cover no-repeat;
+  background: #0b2545 url("city.svg") center bottom / cover no-repeat;
   color: #cfd8e6;
   text-align: center;
   padding: 50px 5% 35px;
@@ -336,15 +298,12 @@ footer strong {
   color: #ffc300;
 }
 
-/* small screens */
-
 @media (max-width: 600px) {
   nav a {
     margin: 0 12px 0 0;
   }
 }
 
-/* printing */
 
 @media print {
   header,

@@ -17,8 +17,7 @@ body {
   color: #222222;
   line-height: 1.6;
   background-color: #eef3f8;
-  /* a soft picture that stays still while you scroll */
-  background-image: url(../images/site-bg.svg);
+  background-image: url("site-bg.svg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -37,7 +36,6 @@ li {
   margin: 8px 0;
 }
 
-/* header and menu */
 
 header {
   background-color: #0b2545;
@@ -46,7 +44,6 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  /* stays at the top while you scroll */
   position: sticky;
   top: 0;
   z-index: 10;
@@ -74,13 +71,11 @@ nav a:hover {
   color: #ffc300;
 }
 
-/* the page we are on */
 nav a.active {
   color: #ffc300;
   border-bottom: 3px solid #ffc300;
 }
 
-/* yellow login button in the menu */
 nav a.login-link {
   background-color: #ffc300;
   color: #0b2545;
@@ -89,15 +84,10 @@ nav a.login-link {
   border-radius: 5px;
 }
 
-/* warning stripe */
-
-/* yellow and blue warning tape under the top section */
 .stripe {
   height: 14px;
-  background-image: url(../images/stripe.svg);
+  background-image: url("stripe.svg");
 }
-
-/* page title */
 
 .page-title {
   background-color: #0b2545;
@@ -121,8 +111,6 @@ nav a.login-link {
   background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-disasters.svg);
 }
 
-/* sections */
-
 section {
   max-width: 1000px;
   margin: 0 auto;
@@ -134,16 +122,11 @@ section h2 {
   margin-bottom: 25px;
 }
 
-/* boxes in a row */
-
-/* boxes sit side by side and drop to the next line when there is no room */
 .grid {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
-
-/* columns */
 
 .columns {
   display: flex;
@@ -166,9 +149,6 @@ section h2 {
   border-left: 8px solid #d7263d;
 }
 
-/* flip cards */
-
-/* flip cards: front and back sit on top of each other and the card turns on hover */
 .flip-card {
   flex: 1 1 220px;
   height: 220px;
@@ -233,7 +213,6 @@ section h2 {
   transform: rotateY(180deg);
 }
 
-/* myth cards: purple picture in front, green answer at the back */
 .myth .front {
   justify-content: center;
   background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-myths.svg);
@@ -247,37 +226,32 @@ section h2 {
   background-color: #1b8a55;
 }
 
-/* a picture for the front of each card */
-
 .front.bg-cyclone {
-  background-image: url(../images/cyclone.svg);
+  background-image: url("cyclone.svg");
 }
 
 .front.bg-earthquake {
-  background-image: url(../images/earthquake.svg);
+  background-image: url("earthquake.svg");
 }
 
 .front.bg-fire {
-  background-image: url(../images/fire.svg);
+  background-image: url("fire.svg");
 }
 
 .front.bg-flood {
-  background-image: url(../images/flood.svg);
+  background-image: url("flood.svg");
 }
 
 .front.bg-heatwave {
-  background-image: url(../images/heatwave.svg);
+  background-image: url("heatwave.svg");
 }
 
 .front.bg-landslide {
-  background-image: url(../images/landslide.svg);
+  background-image: url("landslide.svg");
 }
 
-/* footer */
-
-/* the city picture sits at the bottom of the footer */
 footer {
-  background: #0b2545 url(../images/city.svg) center bottom / cover no-repeat;
+  background: #0b2545 url("city.svg") center bottom / cover no-repeat;
   color: #cfd8e6;
   text-align: center;
   padding: 50px 5% 35px;
@@ -288,15 +262,11 @@ footer strong {
   color: #ffc300;
 }
 
-/* small screens */
-
 @media (max-width: 600px) {
   nav a {
     margin: 0 12px 0 0;
   }
 }
-
-/* printing */
 
 @media print {
   header,
