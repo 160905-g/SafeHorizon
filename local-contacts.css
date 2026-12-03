@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -13,7 +14,6 @@ body {
   color: #222222;
   line-height: 1.6;
   background-color: #eef3f8;
-  
   background-image: url("site-bg.svg");
   background-size: cover;
   background-position: center;
@@ -33,7 +33,6 @@ li {
   margin: 8px 0;
 }
 
-
 header {
   background-color: #0b2545;
   padding: 15px 5%;
@@ -41,7 +40,6 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-
   position: sticky;
   top: 0;
   z-index: 10;
@@ -69,12 +67,10 @@ nav a:hover {
   color: #ffc300;
 }
 
-
 nav a.active {
   color: #ffc300;
   border-bottom: 3px solid #ffc300;
 }
-
 
 nav a.login-link {
   background-color: #ffc300;
@@ -84,12 +80,10 @@ nav a.login-link {
   border-radius: 5px;
 }
 
-
 .stripe {
   height: 14px;
   background-image: url("stripe.svg");
 }
-
 
 .page-title {
   background-color: #0b2545;
@@ -113,8 +107,6 @@ nav a.login-link {
   background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url("banner-local.svg");
 }
 
-
-
 section {
   max-width: 1000px;
   margin: 0 auto;
@@ -126,8 +118,6 @@ section h2 {
   margin-bottom: 25px;
 }
 
-
-
 .notice {
   background-color: #fff6d6;
   border-left: 6px solid #ffc300;
@@ -135,8 +125,6 @@ section h2 {
   margin-top: 25px;
   border-radius: 5px;
 }
-
-
 
 table {
   width: 100%;
@@ -162,7 +150,6 @@ td.number {
   color: #d7263d;
 }
 
-
 .chips {
   display: flex;
   flex-wrap: wrap;
@@ -187,7 +174,6 @@ td.number {
   color: #555555;
   margin-bottom: 15px;
 }
-
 
 .state-box {
   display: none;
@@ -215,15 +201,11 @@ footer strong {
   color: #ffc300;
 }
 
-/* small screens */
-
 @media (max-width: 600px) {
   nav a {
     margin: 0 12px 0 0;
   }
 }
-
-/* printing */
 
 @media print {
   header,
