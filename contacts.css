@@ -99,7 +99,7 @@ nav a.login-link {
 }
 
 .page-contacts .page-title {
-  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-contacts.svg);
+  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url("banner-contacts.svg");
 }
 section {
   max-width: 1000px;
