@@ -1,6 +1,3 @@
-/* SafeHorizon - styles for kids-corner.html (only this page uses this file) */
-
-/* reset and basic page style */
 
 * {
   margin: 0;
@@ -17,8 +14,7 @@ body {
   color: #222222;
   line-height: 1.6;
   background-color: #eef3f8;
-  /* a soft picture that stays still while you scroll */
-  background-image: url(../images/site-bg.svg);
+  background-image: url("site-bg.svg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -37,8 +33,6 @@ li {
   margin: 8px 0;
 }
 
-/* header and menu */
-
 header {
   background-color: #0b2545;
   padding: 15px 5%;
@@ -46,7 +40,6 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  /* stays at the top while you scroll */
   position: sticky;
   top: 0;
   z-index: 10;
@@ -74,13 +67,11 @@ nav a:hover {
   color: #ffc300;
 }
 
-/* the page we are on */
 nav a.active {
   color: #ffc300;
   border-bottom: 3px solid #ffc300;
 }
 
-/* yellow login button in the menu */
 nav a.login-link {
   background-color: #ffc300;
   color: #0b2545;
@@ -89,15 +80,10 @@ nav a.login-link {
   border-radius: 5px;
 }
 
-/* warning stripe */
-
-/* yellow and blue warning tape under the top section */
 .stripe {
   height: 14px;
-  background-image: url(../images/stripe.svg);
+  background-image: url("stripe.svg");
 }
-
-/* page title */
 
 .page-title {
   background-color: #0b2545;
@@ -118,10 +104,8 @@ nav a.login-link {
 }
 
 .page-kids .page-title {
-  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-kids.svg);
+  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url("banner-kids.svg");
 }
-
-/* sections */
 
 section {
   max-width: 1000px;
@@ -134,20 +118,12 @@ section h2 {
   margin-bottom: 25px;
 }
 
-/* boxes in a row */
-
-/* boxes sit side by side and drop to the next line when there is no room */
 .grid {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
 
-/* cards with a picture */
-
-/* cards with a picture behind the text.
-   The picture is its own layer (::before), so we can blur it
-   without blurring the words. */
 .photo-card {
   position: relative;
   flex: 1 1 220px;
@@ -165,7 +141,6 @@ section h2 {
   transition: transform 0.25s;
 }
 
-/* the blurred picture (each card gets its own picture further down) */
 .photo-card::before {
   content: "";
   position: absolute;
@@ -179,7 +154,6 @@ section h2 {
   transition: filter 0.4s, transform 0.4s;
 }
 
-/* a soft dark layer so the white text is easy to read */
 .photo-card::after {
   content: "";
   position: absolute;
@@ -197,7 +171,6 @@ section h2 {
   color: white;
 }
 
-/* when the mouse is on a card: it lifts, the blur clears and the picture zooms a little */
 a.photo-card:hover {
   transform: translateY(-6px);
 }
@@ -207,25 +180,21 @@ a.photo-card:hover::before {
   transform: scale(1.08);
 }
 
-/* a picture for each card */
-
 .pc-call::before {
-  background-image: url(../images/call.svg);
+  background-image: url("call.svg");
 }
 
 .pc-listen::before {
-  background-image: url(../images/listen.svg);
+  background-image: url("listen.svg");
 }
 
 .pc-move::before {
-  background-image: url(../images/move.svg);
+  background-image: url("move.svg");
 }
 
 .pc-stop::before {
-  background-image: url(../images/stop.svg);
+  background-image: url("stop.svg");
 }
-
-/* notice box */
 
 .notice {
   background-color: #fff6d6;
@@ -235,9 +204,6 @@ a.photo-card:hover::before {
   border-radius: 5px;
 }
 
-/* kids page colours */
-
-/* the kids page uses purple and pink instead of blue and red */
 .page-kids {
   background-color: #fff8e7;
 }
@@ -256,11 +222,8 @@ a.photo-card:hover::before {
   border-radius: 25px;
 }
 
-/* footer */
-
-/* the city picture sits at the bottom of the footer */
 footer {
-  background: #0b2545 url(../images/city.svg) center bottom / cover no-repeat;
+  background: #0b2545 url("city.svg") center bottom / cover no-repeat;
   color: #cfd8e6;
   text-align: center;
   padding: 50px 5% 35px;
@@ -271,15 +234,11 @@ footer strong {
   color: #ffc300;
 }
 
-/* small screens */
-
 @media (max-width: 600px) {
   nav a {
     margin: 0 12px 0 0;
   }
 }
-
-/* printing */
 
 @media print {
   header,
