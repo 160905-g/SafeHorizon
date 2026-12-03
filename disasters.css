@@ -104,7 +104,7 @@ nav a.login-link {
 }
 
 .page-disasters .page-title {
-  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-disasters.svg);
+  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url("banner-disasters.svg");
 }
 
 section {
@@ -211,7 +211,7 @@ section h2 {
 
 .myth .front {
   justify-content: center;
-  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-myths.svg);
+  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url("banner-myths.svg");
 }
 
 .myth .front::before {
