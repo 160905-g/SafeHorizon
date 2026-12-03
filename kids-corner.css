@@ -1,0 +1,289 @@
+/* SafeHorizon - styles for kids-corner.html (only this page uses this file) */
+
+/* reset and basic page style */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #222222;
+  line-height: 1.6;
+  background-color: #eef3f8;
+  /* a soft picture that stays still while you scroll */
+  background-image: url(../images/site-bg.svg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h1, h2, h3 {
+  color: #0b2545;
+  line-height: 1.2;
+}
+
+ul, ol {
+  margin-left: 25px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+/* header and menu */
+
+header {
+  background-color: #0b2545;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  /* stays at the top while you scroll */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #ffc300;
+}
+
+nav a {
+  color: #cfd8e6;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #ffc300;
+}
+
+/* the page we are on */
+nav a.active {
+  color: #ffc300;
+  border-bottom: 3px solid #ffc300;
+}
+
+/* yellow login button in the menu */
+nav a.login-link {
+  background-color: #ffc300;
+  color: #0b2545;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 5px;
+}
+
+/* warning stripe */
+
+/* yellow and blue warning tape under the top section */
+.stripe {
+  height: 14px;
+  background-image: url(../images/stripe.svg);
+}
+
+/* page title */
+
+.page-title {
+  background-color: #0b2545;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px 5%;
+}
+
+.page-title h1 {
+  color: white;
+  font-size: 42px;
+}
+
+.page-title p {
+  color: #cfd8e6;
+  margin-top: 8px;
+}
+
+.page-kids .page-title {
+  background-image: linear-gradient(rgba(11, 37, 69, 0.3), rgba(11, 37, 69, 0.3)), url(../images/banner-kids.svg);
+}
+
+/* sections */
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 5% 10px;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* boxes in a row */
+
+/* boxes sit side by side and drop to the next line when there is no room */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* cards with a picture */
+
+/* cards with a picture behind the text.
+   The picture is its own layer (::before), so we can blur it
+   without blurring the words. */
+.photo-card {
+  position: relative;
+  flex: 1 1 220px;
+  min-height: 210px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border-radius: 12px;
+  overflow: hidden;
+  color: white;
+  text-decoration: none;
+  background-color: #0b2545;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s;
+}
+
+/* the blurred picture (each card gets its own picture further down) */
+.photo-card::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  bottom: -12px;
+  left: -12px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(3px);
+  transition: filter 0.4s, transform 0.4s;
+}
+
+/* a soft dark layer so the white text is easy to read */
+.photo-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.05) 20%, rgba(11, 37, 69, 0.75));
+}
+
+.photo-card h3,
+.photo-card p {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+/* when the mouse is on a card: it lifts, the blur clears and the picture zooms a little */
+a.photo-card:hover {
+  transform: translateY(-6px);
+}
+
+a.photo-card:hover::before {
+  filter: blur(0);
+  transform: scale(1.08);
+}
+
+/* a picture for each card */
+
+.pc-call::before {
+  background-image: url(../images/call.svg);
+}
+
+.pc-listen::before {
+  background-image: url(../images/listen.svg);
+}
+
+.pc-move::before {
+  background-image: url(../images/move.svg);
+}
+
+.pc-stop::before {
+  background-image: url(../images/stop.svg);
+}
+
+/* notice box */
+
+.notice {
+  background-color: #fff6d6;
+  border-left: 6px solid #ffc300;
+  padding: 15px 20px;
+  margin-top: 25px;
+  border-radius: 5px;
+}
+
+/* kids page colours */
+
+/* the kids page uses purple and pink instead of blue and red */
+.page-kids {
+  background-color: #fff8e7;
+}
+
+.page-kids header,
+.page-kids .page-title,
+.page-kids footer {
+  background-color: #4b2f8a;
+}
+
+.page-kids h2 {
+  color: #4b2f8a;
+}
+
+.page-kids .photo-card {
+  border-radius: 25px;
+}
+
+/* footer */
+
+/* the city picture sits at the bottom of the footer */
+footer {
+  background: #0b2545 url(../images/city.svg) center bottom / cover no-repeat;
+  color: #cfd8e6;
+  text-align: center;
+  padding: 50px 5% 35px;
+  margin-top: 60px;
+}
+
+footer strong {
+  color: #ffc300;
+}
+
+/* small screens */
+
+@media (max-width: 600px) {
+  nav a {
+    margin: 0 12px 0 0;
+  }
+}
+
+/* printing */
+
+@media print {
+  header,
+  footer {
+    display: none;
+  }
+}
